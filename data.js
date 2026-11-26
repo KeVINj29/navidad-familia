@@ -262,6 +262,88 @@ const FAMILIA = [
         ],
         gustosExtras: ""
         */
+    },
+    {
+        id: "Socorro",
+        nombre: "Socorro",
+        apodo: "Tita",
+        avatar: "👵",
+        tallas: {
+            playera: "Mediana (M) (sudadera)",
+            calzado: "Del 4 MX (botines o tenis)"
+        },
+        siDesea: [
+            "De preferencia botines o tenis rojos (del 4)",
+            "Sudadera color tinto (talla mediana)",
+            "Si no encuentran, otra opción que combine"
+        ],
+/*        noDesea: [
+            // "Evitar esto",
+            // "Evitar aquello"
+        ],
+        gustosExtras: ""
+        */
+    },
+    {
+        id: "Tono",
+        nombre: "Toño",
+//        apodo: "",
+        avatar: "👨",
+        tallas: {
+            playera: "M o G",
+            pantalon: "Talla 40"
+        },
+        siDesea: [
+            "Playera color rojo (talla M o G)",
+            "Pantalón talla 40"
+        ],
+/*        noDesea: [
+            // "Evitar esto",
+            // "Evitar aquello"
+        ],
+        gustosExtras: ""
+        */
+    },
+    {
+        id: "Alejandro",
+        nombre: "Alejandro",
+        apodo: "chino",
+        avatar: "🧑",
+        tallas: {
+            pantalon: "Talla 32"
+        },
+        siDesea: [
+            "Un pantalón talla 32",
+            "Unos tenis blancos",
+            "Una chamarra roja"
+        ],
+/*        noDesea: [
+            // "Evitar esto",
+            // "Evitar aquello"
+        ],
+        gustosExtras: ""
+        */
+    },
+    {
+        id: "Kevin",
+        nombre: "Kevin",
+//        apodo: "",
+        avatar: "🧑",
+        tallas: {
+            playera: "Mediana (M)",
+            pantalon: "Talla 34 (recto)",
+            calzado: "28.5 - 29 MX (tenis)"
+        },
+/*        siDesea: [
+            // "Idea 1",
+            // "Idea 2"
+        ],
+        noDesea: [
+            // "Evitar esto",
+            // "Evitar aquello"
+        ],
+        gustosExtras: ""
+        */
     }
 ];
 
